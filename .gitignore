@@ -1,0 +1,10 @@
+# Ignore Maven build output.
+target/
+
+# Ignore IDE files.
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
